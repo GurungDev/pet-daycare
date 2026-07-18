@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4faf6;
+  --foreground: #1a2f24;
+  --muted: #dcefe0;
+  --muted-foreground: #4a6a58;
+  --primary: #7cb342;
+  --primary-deep: #4e7a28;
+  --accent: #00a0e3;
+  --accent-deep: #007db3;
+  --sky: #00a0e3;
+  --sky-soft: #d6f0fb;
+  --surface: #ffffff;
+  --border: #c5e0ce;
+  --ring: #7cb342;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-deep: var(--primary-deep);
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+  --color-sky: var(--sky);
+  --color-sky-soft: var(--sky-soft);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-nunito);
+  --font-display: var(--font-varela);
+  --font-script: var(--font-caveat);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-nunito), system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-varela), var(--font-nunito), system-ui, sans-serif;
+}
+
+.font-script {
+  font-family: var(--font-caveat), cursive;
+}
+
+.meadow-wash {
+  background:
+    radial-gradient(ellipse 80% 50% at 10% 20%, rgba(0, 160, 227, 0.14), transparent 55%),
+    radial-gradient(ellipse 70% 45% at 90% 10%, rgba(124, 179, 66, 0.16), transparent 50%),
+    radial-gradient(ellipse 60% 40% at 50% 100%, rgba(0, 160, 227, 0.08), transparent 55%),
+    var(--background);
+}
+
+.soft-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+.focus-ring:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+}
