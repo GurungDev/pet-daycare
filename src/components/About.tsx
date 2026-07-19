@@ -13,22 +13,23 @@ export function About() {
       <div className="soft-grain pointer-events-none absolute inset-0 opacity-60" aria-hidden />
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-20">
         <motion.div
-          className="relative aspect-square overflow-hidden border border-white/50 bg-white/25 shadow-[0_8px_40px_rgba(30,60,40,0.08)] backdrop-blur-xl md:aspect-[5/6]"
-          style={{ borderRadius: "23% 77% 58% 42% / 23% 48% 52% 77%" }}
+          className="relative aspect-square overflow-hidden bg-white/35 shadow-[0_12px_40px_rgba(61,139,46,0.1)] backdrop-blur-xl md:aspect-[5/6]"
+          style={{ borderRadius: "30% 70% 58% 42% / 52% 49% 51% 48% " }}
           initial={reduceMotion ? false : { opacity: 0, y: 28 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         >
           <Image
-            src="/logo.png"
-            alt="pet care logo — golden puppy holding a yellow tulip"
+            src="/dog-cat.png"
+            alt="Golden puppy and tabby kitten playing together in a sunny garden"
             fill
             className="object-cover object-center"
             sizes="(max-width: 1024px) 100vw, 50vw"
             priority
           />
         </motion.div>
+        
 
         <div className="lg:pl-4">
           <Reveal>

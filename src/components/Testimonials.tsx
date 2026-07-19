@@ -22,8 +22,16 @@ const quotes = [
 
 export function Testimonials() {
   return (
-    <section className="bg-primary-deep px-5 py-24 text-white md:px-8 md:py-32">
-      <div className="mx-auto max-w-6xl">
+    <section className="relative overflow-hidden bg-primary-deep px-5 py-24 text-white md:px-8 md:py-32">
+      <div
+        className="pointer-events-none absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(ellipse 60% 50% at 10% 20%, rgba(61,184,232,0.25), transparent 55%), radial-gradient(ellipse 50% 40% at 90% 80%, rgba(247,168,192,0.18), transparent 50%)",
+        }}
+        aria-hidden
+      />
+      <div className="relative mx-auto max-w-6xl">
         <Reveal>
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-sky">Families</p>
         </Reveal>

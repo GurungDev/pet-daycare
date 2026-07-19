@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { BrandMark, BrandWordmark } from "./Brand";
+import { BrandLogo } from "./Brand";
 import { brand } from "@/lib/brand";
 
 const links = [
@@ -31,17 +31,13 @@ export function Header() {
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
         scrolled
-          ? "bg-surface/90 shadow-[0_1px_0_var(--border)] backdrop-blur-md"
+          ? "glass shadow-[0_1px_0_var(--border)]"
           : "bg-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 md:px-8">
-        <a href="#top" className="focus-ring flex items-center gap-2">
-          <BrandMark className={`h-8 w-8 ${scrolled ? "" : "brightness-0 invert"}`} />
-          <BrandWordmark
-            size="sm"
-            className={scrolled ? "" : "[&_.text-primary]:text-white [&_.text-sky]:text-sky-soft"}
-          />
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3 md:px-8">
+        <a href="#top" className="focus-ring inline-flex items-center" aria-label="pet care home">
+          <BrandLogo height={52} priority className="drop-shadow-sm sm:h-[58px]" />
         </a>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">

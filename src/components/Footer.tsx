@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { BrandMark, BrandWordmark } from "./Brand";
+import { BrandLogo } from "./Brand";
 import { brand } from "@/lib/brand";
 
 const navLinks = [
@@ -40,19 +40,15 @@ export function Footer() {
         aria-hidden
       />
       <div
-        className="pointer-events-none absolute -right-16 bottom-0 h-56 w-56 rounded-full bg-primary/30 blur-3xl"
+        className="pointer-events-none absolute -right-16 bottom-0 h-56 w-56 rounded-full bg-blush/25 blur-3xl"
         aria-hidden
       />
 
       <div className="relative mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-20">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-5">
-            <a href="#top" className="focus-ring inline-flex items-center gap-3">
-              <BrandMark className="h-11 w-11 brightness-0 invert" />
-              <BrandWordmark
-                size="lg"
-                className="[&_.text-primary]:text-primary [&_.text-sky]:text-sky-soft"
-              />
+            <a href="#top" className="focus-ring inline-flex items-center" aria-label="pet care home">
+              <BrandLogo height={72} />
             </a>
             <p className="mt-4 max-w-sm text-base leading-relaxed text-sky-soft/90">
               {brand.tagline} Family environment care for dogs and cats — with love, safety, and

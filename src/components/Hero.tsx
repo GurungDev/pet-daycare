@@ -3,7 +3,6 @@
 import Image from "next/image";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
-import { BrandMark } from "./Brand";
 import { brand } from "@/lib/brand";
 
 export function Hero() {
@@ -37,21 +36,21 @@ export function Hero() {
         style={{ y: mediaY, scale: mediaScale }}
       >
         <Image
-          src="/hero.jpg"
-          alt="Happy dog being affectionately petted"
+          src="/hero-section-cat-dog.jpg"
+          alt="Cat and dog cuddling together in warm sunlight"
           fill
           priority
-          className="object-cover object-[72%_center] sm:object-[68%_center] md:object-center"
+          className="object-cover object-[center_35%]"
           sizes="100vw"
         />
       </motion.div>
 
       <div
-        className="absolute inset-0 bg-gradient-to-r from-primary-deep/85 via-primary-deep/50 to-primary-deep/10 md:via-primary-deep/40 md:to-transparent"
+        className="absolute inset-0 bg-gradient-to-r from-primary-deep/80 via-sky/35 to-transparent md:via-primary-deep/30"
         aria-hidden
       />
       <div
-        className="absolute inset-0 bg-gradient-to-t from-primary-deep/75 via-transparent to-primary-deep/20 md:from-primary-deep/45"
+        className="absolute inset-0 bg-gradient-to-t from-primary-deep/70 via-transparent to-sky/20"
         aria-hidden
       />
 
@@ -78,10 +77,8 @@ export function Hero() {
           initial={reduceMotion ? false : { opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.05 }}
-          className="mb-4 flex items-center gap-3"
         >
-          <BrandMark className="h-10 w-10 brightness-0 invert" />
-          <p className="text-xs font-bold uppercase tracking-[0.22em] text-sky-soft">
+          <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-sky-soft">
             {brand.slogan}
           </p>
         </motion.div>
@@ -103,7 +100,7 @@ export function Hero() {
           className="max-w-xl text-xl font-semibold leading-snug text-white sm:text-2xl md:text-3xl"
         >
           Because they are not just pets,{" "}
-          <span className="font-script text-2xl text-sky-soft sm:text-3xl md:text-4xl">
+          <span className="font-script text-2xl text-blush-soft sm:text-3xl md:text-4xl">
             they are family.
           </span>
         </motion.h1>

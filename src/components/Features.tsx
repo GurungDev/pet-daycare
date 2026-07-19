@@ -48,7 +48,7 @@ const icons = {
 
 export function Features() {
   return (
-    <section id="features" className="bg-surface px-5 pt-24 pb-0 md:px-8 md:pt-32">
+    <section id="features" className="bg-white/60 px-5 pt-24 pb-0 backdrop-blur-sm md:px-8 md:pt-32">
       <div className="mx-auto max-w-6xl">
         <Reveal>
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-primary">Why us</p>
@@ -92,15 +92,15 @@ export function Features() {
         </Stagger>
       </div>
 
-      <Reveal delay={0.1} className="">
-        <figure className="-mx-5 md:-mx-8">
+      <Reveal delay={0.1} className="flex justify-center py-0">
+        <figure className="mx-auto flex w-full max-w-3xl justify-center px-5 md:px-8">
           <Image
-            src="/dog-playing-.png"
-            alt="Two golden retrievers playing with a yellow tennis ball"
-            width={1600}
-            height={900}
-            className="block h-auto w-full max-w-6xl"
-            sizes="100vw"
+            src="/girl-cat-dog.png"
+            alt="Girl dancing with a golden puppy and tabby kitten"
+            width={1000}
+            height={500}
+            className="mx-auto block h-auto w-full"
+            sizes="(max-width: 768px) 100vw, 768px"
             priority
           />
         </figure>

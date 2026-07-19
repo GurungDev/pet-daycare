@@ -1,19 +1,22 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f4faf6;
-  --foreground: #1a2f24;
-  --muted: #dcefe0;
-  --muted-foreground: #4a6a58;
-  --primary: #7cb342;
-  --primary-deep: #4e7a28;
-  --accent: #00a0e3;
-  --accent-deep: #007db3;
-  --sky: #00a0e3;
-  --sky-soft: #d6f0fb;
+  --background: #eef8fc;
+  --foreground: #1e3a2f;
+  --muted: #d4efe6;
+  --muted-foreground: #4a6f5e;
+  --primary: #7bc143;
+  --primary-deep: #3d8b2e;
+  --accent: #3db8e8;
+  --accent-deep: #1a9fd0;
+  --sky: #3db8e8;
+  --sky-soft: #d9f3fc;
+  --blush: #f7a8c0;
+  --blush-soft: #ffe4ee;
+  --sun: #ffd56a;
   --surface: #ffffff;
-  --border: #c5e0ce;
-  --ring: #7cb342;
+  --border: #b8e0d0;
+  --ring: #7bc143;
 }
 
 @theme inline {
@@ -27,6 +30,9 @@
   --color-accent-deep: var(--accent-deep);
   --color-sky: var(--sky);
   --color-sky-soft: var(--sky-soft);
+  --color-blush: var(--blush);
+  --color-blush-soft: var(--blush-soft);
+  --color-sun: var(--sun);
   --color-surface: var(--surface);
   --color-border: var(--border);
   --color-ring: var(--ring);
@@ -69,14 +75,23 @@ body {
 
 .meadow-wash {
   background:
-    radial-gradient(ellipse 80% 50% at 10% 20%, rgba(0, 160, 227, 0.14), transparent 55%),
-    radial-gradient(ellipse 70% 45% at 90% 10%, rgba(124, 179, 66, 0.16), transparent 50%),
-    radial-gradient(ellipse 60% 40% at 50% 100%, rgba(0, 160, 227, 0.08), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 8% 15%, rgba(61, 184, 232, 0.22), transparent 55%),
+    radial-gradient(ellipse 65% 45% at 92% 8%, rgba(247, 168, 192, 0.2), transparent 50%),
+    radial-gradient(ellipse 55% 40% at 70% 90%, rgba(123, 193, 67, 0.18), transparent 55%),
+    radial-gradient(ellipse 40% 30% at 40% 50%, rgba(255, 213, 106, 0.12), transparent 50%),
     var(--background);
 }
 
+.glass {
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 8px 32px rgba(61, 139, 46, 0.08);
+}
+
 .soft-grain {
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
 }
 
 .focus-ring:focus-visible {
